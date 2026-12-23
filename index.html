@@ -1,52 +1,108 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sanatan Granth Publishers | || Sanatan Parampara, Sabke Liye ||</title>
-    <style>
-        body { font-family: 'Georgia', 'Segoe UI', serif; margin: 0; padding: 0; background-color: #FAF3E0; color: #4A0E0E; line-height: 1.7; }
-        header { background-color: #6B0F1A; color: #FAF3E0; text-align: center; padding: 45px 20px; border-bottom: 5px solid #C59B27; }
-        header h1 { margin: 0; font-size: 2.2em; letter-spacing: 1px; }
-        header p { font-size: 1.15em; margin-top: 10px; font-weight: bold; color: #F3D06B; }
-        .container { max-width: 880px; margin: 25px auto; padding: 15px; }
-        .card { background-color: #FFFDF7; border: 2px solid #800000; border-radius: 10px; padding: 25px; margin-bottom: 22px; box-shadow: 0 4px 12px rgba(107, 15, 26, 0.12); }
-        h2 { color: #800000; border-bottom: 1px solid #D4AF37; padding-bottom: 8px; margin-top: 0; }
-        .btn { display: inline-block; background-color: #800000; color: #FAF3E0; padding: 13px 24px; text-decoration: none; border-radius: 6px; font-weight: bold; margin-top: 10px; border: 2px solid #C59B27; font-size: 1em; }
-        .btn:hover { background-color: #520000; }
-        footer { text-align: center; padding: 20px; background-color: #6B0F1A; color: #FAF3E0; margin-top: 35px; font-size: 0.9em; border-top: 3px solid #C59B27; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sanatan Granth Publishers | || Sanatan Parampara, Sabke Liye ||</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#FFFDF9;color:#3D0C0E;line-height:1.7}
+.top-bar{background:#6B0F1A;color:#FAF3E0;text-align:center;padding:10px;font-size:.9em}
+nav{background:#FFFDF9;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #EAE0C8;position:sticky;top:0;z-index:100}
+.logo{font-size:1.4em;font-weight:bold;color:#6B0F1A}
+.tag{font-size:.8em;background:#F4EBD0;color:#6B0F1A;padding:4px 10px;border-radius:20px;font-weight:bold}
+.hero{background:linear-gradient(135deg,#7A141D,#B85D19,#E09F3E);color:#FFFDF9;text-align:center;padding:65px 20px}
+.hero h1{font-size:2.2em;margin-bottom:12px}
+.hero p{max-width:600px;margin:0 auto 25px}
+.btn-dark{display:inline-block;background:#3D1C0A;color:#FAF3E0;padding:12px 30px;border-radius:30px;text-decoration:none;font-weight:bold;border:1px solid #F3D06B}
+.sec{padding:40px 20px;max-width:920px;margin:0 auto}
+.sec-title{font-size:1.5em;color:#4A0E0E;margin-bottom:22px;display:flex;justify-content:space-between;align-items:center}
+.sec-title span{font-size:.6em;color:#800000}
+.langs{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;text-align:center}
+.circle{width:105px;height:105px;background:#EFE6D0;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.4em;font-weight:bold;color:#6B0F1A;margin-bottom:8px;border:1px solid #DFD2B5}
+.sages{background:#2B110E;color:#FAF3E0;text-align:center;padding:60px 20px}
+.sages h2{font-size:2em;color:#F3D06B;margin-bottom:10px}
+.btn-white{display:inline-block;background:#FFFDF9;color:#3D0C0E;padding:12px 28px;border-radius:30px;text-decoration:none;font-weight:bold;margin-top:18px}
+.pillars{display:flex;justify-content:space-around;text-align:center;padding:30px 15px;max-width:750px;margin:0 auto;border-bottom:1px solid #EAE0C8}
+.pillars h3{color:#800000;margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.card{border:1px solid #EAE0C8;border-radius:10px;padding:20px;text-align:center;background:#FFF}
+.cover{background:linear-gradient(180deg,#6B0F1A,#901A24);color:#F3D06B;padding:32px 15px;border-radius:8px;margin-bottom:15px;border:2px solid #C59B27}
+.btn-m{display:block;background:#6B0F1A;color:#FAF3E0;padding:12px;text-decoration:none;border-radius:6px;font-weight:bold;margin-top:12px}
+.editorial{background:#EFE5C8;padding:45px 22px;color:#3D1C0A}
+.inner{max-width:820px;margin:0 auto}
+.editorial h2{color:#6B0F1A;margin:25px 0 10px}
+.editorial h2:first-child{margin-top:0}
+.editorial p{margin-bottom:14px}
+footer{background:#F4ECD6;padding:30px 20px 45px;color:#4A0E0E}
+details{border-bottom:1px solid #D5C7A3;padding:15px 0}
+summary{font-weight:bold;cursor:pointer;list-style:none;display:flex;justify-content:space-between;color:#5C1216}
+summary::after{content:"+";font-size:1.3em}
+details[open] summary::after{content:"−"}
+details p{margin-top:10px;font-size:.95em}
+.copy{margin-top:25px;font-size:.85em;color:#6E5840}
+</style>
 </head>
 <body>
-
-<header>
-    <h1>🚩 Sanatan Granth Publishers 🚩</h1>
-    <p>|| Sanatan Parampara, Sabke Liye ||</p>
-</header>
-
-<div class="container">
-    <div class="card">
-        <h2>हमारे बारे में (About Us)</h2>
-        <p><strong>Sanatan Granth Publishers</strong> की स्थापना <strong>सन्नी कुमार पाण्डे (Sunny Kumar Pandey)</strong> द्वारा की गई है। हमारा संकल्प भारतीय सनातन संस्कृति, श्रीरामचरितमानस, श्रीमद्भगवद्गीता और श्रीहनुमान जी की महिमा को सरल, प्रमाणिक और आधुनिक रूप में जन-जन तक पहुँचाना है।</p>
-    </div>
-
-    <div class="card">
-        <h2>हमारी प्रमुख पुस्तक (Featured Book)</h2>
-        <h3>📖 श्री हनुमान संग्रह (The Lord Hanuman Scriptures)</h3>
-        <p>182 पृष्ठों की एक विशेष द्वैभाषी (हिंदी-अंग्रेज़ी) पुस्तक, जिसमें श्रीहनुमान जी के दुर्लभ स्तोत्र, हनुमान चालीसा और आध्यात्मिक ज्ञान संकलित है।</p>
-        <p><em>स्थिति: शीघ्र ही Google Play Books पर उपलब्ध</em></p>
-    </div>
-
-    <div class="card">
-        <h2>हमसे जुड़ें (Official Hub)</h2>
-        <p>हमारे YouTube चैनल, Instagram, X (Twitter), Pinterest और आने वाली पुस्तकों के सभी आधिकारिक लिंक एक ही स्थान पर देखने के लिए नीचे दिए गए बटन पर क्लिक करें:</p>
-        <a href="LINKTREE_LINK" target="_blank" class="btn">🚩 सभी आधिकारिक लिंक्स देखें (Linktree)</a>
-    </div>
+<div class="top-bar">🚩 || Sanatan Parampara, Sabke Liye || — Sanatan Granth Publishers</div>
+<nav><div class="logo">🚩 Sanatan Granth</div><div class="tag">Publishers</div></nav>
+<div class="hero">
+<h1>Blessings for Every Home</h1>
+<p>PRESERVING AUTHENTIC SANATAN SCRIPTURES, VEDIC WISDOM & LORD HANUMAN LITERATURE</p>
+<a href="#books" class="btn-dark">Discover Now</a>
 </div>
-
+<div class="sec">
+<div class="sec-title">Books by different languages <span>Bilingual</span></div>
+<div class="langs">
+<div><div class="circle">हिंदी</div><b>Hindi</b></div>
+<div><div class="circle">संस्कृत</div><b>Sanskrit</b></div>
+<div><div class="circle">English</div><b>English</b></div>
+</div>
+</div>
+<div class="sages">
+<h2>Sages, Scholars, & Seers</h2>
+<p>EXPLORE SPIRITUAL SCRIPTURES & DIGITAL SERIES</p>
+<a href="https://linktr.ee/sanatangranthpublishers" target="_blank" class="btn-white">All Official Links (Linktree)</a>
+</div>
+<div class="pillars">
+<div><div style="font-size:2.2em;color:#800000">ॐ</div><h3>Shubh</h3></div>
+<div><div style="font-size:2.2em;color:#800000">🪷</div><h3>Shuddh</h3></div>
+<div><div style="font-size:2.2em;color:#800000">🪔</div><h3>Pavitra</h3></div>
+</div>
+<div class="sec" id="books">
+<div class="sec-title">Featured Publications <span>Sanatan Granth</span></div>
+<div class="grid">
+<div class="card">
+<div class="cover"><b>|| श्री हनुमान संग्रह ||</b><br><big>The Lord Hanuman Scriptures</big><br><small>182 Pages • Bilingual</small></div>
+<b>श्री हनुमान संग्रह (The Lord Hanuman Scriptures)</b>
+<p style="color:#800000;margin-top:6px">Coming Soon on Google Play Books</p>
+<a href="https://linktr.ee/sanatangranthpublishers" target="_blank" class="btn-m">View Updates</a>
+</div>
+<div class="card">
+<div class="cover"><b>|| ४३ विशेष श्रृंखला ||</b><br><big>Hanuman Chalisa 43 Shorts</big><br><small>Verse-by-Verse Meaning</small></div>
+<b>हनुमान चालीसा भावार्थ एवं भजन माला</b>
+<p style="color:#800000;margin-top:6px">Watch on YouTube & Instagram</p>
+<a href="https://linktr.ee/sanatangranthpublishers" target="_blank" class="btn-m">Watch Series</a>
+</div>
+</div>
+</div>
+<div class="editorial">
+<div class="inner">
+<h2>All About Sanatan Granth Publishers</h2>
+<p>Sanatana Dharma represents the timeless path of righteous living. Founded by <strong>Sunny Kumar Pandey</strong>, <strong>Sanatan Granth Publishers</strong> upholds these sacred values, aiming to provide readers worldwide with an authentic and accessible spiritual experience.</p>
+<p>Our commitment lies in delivering pure, error-free, and bilingual (Hindi-English) spiritual literature right to your screens and bookshelves for every generation.</p>
+<h2>Scriptures of Sanatan Dharm</h2>
+<p>From the ancient Vedas and Upanishads to the Shrimad Bhagavad Gita, Shri Ramcharitmanas, and Shri Hanuman Chalisa—each scripture provides profound insights into spirituality, ethics, and disciplined living. Through our 182-page bilingual work <em>'The Lord Hanuman Scriptures' (श्री हनुमान संग्रह)</em>, we strive to preserve this divine heritage.</p>
+</div>
+</div>
 <footer>
-    <p>© 2026 Sanatan Granth Publishers | संस्थापक: सन्नी कुमार पाण्डे (Sunny Kumar Pandey)</p>
+<div class="inner">
+<details><summary>ABOUT</summary><p><strong>Sanatan Granth Publishers</strong> (|| Sanatan Parampara, Sabke Liye ||) is founded by <strong>Sunny Kumar Pandey</strong>, dedicated to authentic Sanatan scriptures and devotional media.</p></details>
+<details><summary>HELP & CONTACT</summary><p>For inquiries or collaborations, email us at: <strong>contact.sanatangranthpublishers@gmail.com</strong></p></details>
+<details><summary>SOCIAL CHANNELS</summary><p><a href="https://linktr.ee/sanatangranthpublishers" target="_blank" style="color:#6B0F1A;font-weight:bold">🚩 All Official Links (Linktree)</a></p></details>
+<details><summary>PUBLISHER DETAILS</summary><p><strong>Sanatan Granth Publishers</strong> • Founder: Sunny Kumar Pandey • Jamshedpur, Jharkhand, India</p></details>
+<div class="copy">© 2026 SANATAN GRANTH PUBLISHERS • || Sanatan Parampara, Sabke Liye ||</div>
+</div>
 </footer>
-
 </body>
 </html>
